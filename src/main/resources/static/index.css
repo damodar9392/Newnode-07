@@ -1,0 +1,13 @@
+/* target the class using a dot (.) */
+.main-header {
+    background-color: #dc3d3d;
+    padding: 60px;
+    text-align: center;
+}
+
+.title {
+    color: #17a550;
+    font-family: 'Helvetica', sans-serif;
+    font-size: 2.5rem;
+    letter-spacing: 1px; /* Gives a premium, clean look */
+}

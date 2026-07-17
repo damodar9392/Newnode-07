@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designed Webpage with Blinking Link</title>
+    <style>
+       
+        body {
+            
+            background-image: url('https://th.bing.com/th/id/OIP.nQmp_QUFNSWYpwTDBBZpCgHaEL?w=282&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3'); 
+            background-size: cover;       
+            background-position: center;  
+            background-attachment: fixed;  
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh; 
+        }
+
+        /* 2. Glass-morphism Content Card Design */
+        .profile-card {
+            background: rgba(255, 255, 255, 0.85); /* White background with transparency */
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        /* 3. The Blinking Link Styling */
+        .blink-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #ff4757;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            
+            /* This triggers the blinking animation defined below */
+            animation: blinker 1s linear infinite; 
+        }
+
+        /* 4. The Blinking Animation Logic */
+        @keyframes blinker {
+            50% {
+                opacity: 0; /* Makes the link completely invisible halfway through the second */
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <div class="profile-card">
+        <h1>Welcome to My Assignment</h1>
+        <p>This page features a full-screen background image, a structured CSS design container, and a modern blinking link button below.</p>
+        
+        <!-- The Blinking Link -->
+        <a href="https://www.bing.com/ck/a?!&&p=94199d6ad4ccfa48cab65edd388c783225d92479f9fae1bdef856806725c23d8JmltdHM9MTc4NDI0NjQwMA&ptn=3&ver=2&hsh=4&fclid=3c776b36-8da2-68b6-25f2-7dea8cc06923&psq=vnrvjiet+&u=a1aHR0cHM6Ly93d3cudm5ydmppZXQuYWMuaW4v" target="_blank" class="blink-link">CLICK HERE TO REGISTER</a>
+    </div>
+
+</body>
+</html>
